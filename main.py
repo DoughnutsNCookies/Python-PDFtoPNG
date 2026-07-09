@@ -2,8 +2,9 @@ import fitz
 import os
 import glob
 
-INPUT_DIR = "input"
-OUTPUT_DIR = "output"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+INPUT_DIR = os.path.join(BASE_DIR, "input")
+OUTPUT_DIR = os.path.join(BASE_DIR, "output")
 SCALE = 2.0
 
 
